@@ -1,0 +1,8 @@
+{
+  "evaluation": "AI-judged exploratory evaluation",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "independent_human_validation": false,
+  "reference_inventory": "AI-generated passage-level proxy",
+  "original_test_results_preserved": true,
+  "same_model_evaluation_bias": true
+}

@@ -1,0 +1,5 @@
+arch,matched,reference_count,reference_coverage,reference_annotation_completion,label_provenance
+A,3,12,0.25,1.0,same_model_AI_judged
+B,3,12,0.25,1.0,same_model_AI_judged
+C,3,12,0.25,1.0,same_model_AI_judged
+D,3,12,0.25,1.0,same_model_AI_judged

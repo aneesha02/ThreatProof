@@ -1,0 +1,9 @@
+policy,claims,nonempty_tasks,supported,semantic_support_lower_bound,semantic_support_resolved,support_judgment_coverage,jointly_valid,joint_validity_lower_bound,reference_recovered,reference_pairs,reference_coverage,original_supported_drafts,original_supported_retained,unchanged_supported_retention,original_unsupported_drafts,unchanged_false_acceptance,repaired_outputs,rating_errors,reference_match_warnings,label_provenance
+archived_D,29,8,26,0.896551724137931,0.896551724137931,1.0,22,0.7586206896551724,0,2,0.0,,,,,,,0,4,same_model_AI_judged
+strict,28,8,27,0.9642857142857143,0.9642857142857143,1.0,24,0.8571428571428571,0,2,0.0,30.0,27.0,0.9,4.0,0.25,0.0,0,4,same_model_AI_judged
+qualified,28,8,27,0.9642857142857143,0.9642857142857143,1.0,24,0.8571428571428571,0,2,0.0,30.0,27.0,0.9,4.0,0.25,0.0,0,4,same_model_AI_judged
+revision,32,8,31,0.96875,0.96875,1.0,26,0.8125,0,2,0.0,30.0,27.0,0.9,4.0,0.25,4.0,0,4,same_model_AI_judged
+no_mechanical,28,8,27,0.9642857142857143,0.9642857142857143,1.0,24,0.8571428571428571,0,2,0.0,30.0,27.0,0.9,4.0,0.25,0.0,0,4,same_model_AI_judged
+mechanical_only,34,8,30,0.8823529411764706,0.8823529411764706,1.0,26,0.7647058823529411,0,2,0.0,30.0,30.0,1.0,4.0,1.0,0.0,0,4,same_model_AI_judged
+no_uncertainty,28,8,27,0.9642857142857143,0.9642857142857143,1.0,24,0.8571428571428571,0,2,0.0,30.0,27.0,0.9,4.0,0.25,0.0,0,4,same_model_AI_judged
+evidence_first,16,7,16,1.0,1.0,1.0,14,0.875,0,2,0.0,,,,,,,0,3,same_model_AI_judged

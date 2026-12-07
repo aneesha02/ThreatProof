@@ -1,0 +1,9 @@
+mode,policy,cases,resolved,correct,accuracy_lower_bound,false_acceptance_lower_bound,supported_retention_lower_bound,unresolved
+model_verifier,mechanical_only,8,8,3,0.375,0.7142857142857143,1.0,0
+model_verifier,no_mechanical,8,8,4,0.5,0.5714285714285714,1.0,0
+model_verifier,no_uncertainty,8,8,5,0.625,0.42857142857142855,1.0,0
+model_verifier,strict,8,8,5,0.625,0.42857142857142855,1.0,0
+oracle_gate_unit_test,mechanical_only,8,8,3,0.375,0.7142857142857143,1.0,0
+oracle_gate_unit_test,no_mechanical,8,8,6,0.75,0.2857142857142857,1.0,0
+oracle_gate_unit_test,no_uncertainty,8,8,7,0.875,0.14285714285714285,1.0,0
+oracle_gate_unit_test,strict,8,8,8,1.0,0.0,1.0,0

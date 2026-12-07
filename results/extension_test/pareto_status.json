@@ -1,0 +1,14 @@
+[
+  {
+    "policy": "strict",
+    "non_dominated": false
+  },
+  {
+    "policy": "qualified",
+    "non_dominated": false
+  },
+  {
+    "policy": "revision",
+    "non_dominated": true
+  }
+]

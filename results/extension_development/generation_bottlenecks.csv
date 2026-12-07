@@ -1,0 +1,17 @@
+arm,field,reference_pairs,reference_source_available,raw_drafts,raw_jointly_valid,raw_reference_matches,final_claims,final_reference_matches
+fixed_draft,attribution,0,0,6,5,0,4,0
+fixed_draft,goals,0,0,6,4,0,6,0
+fixed_draft,capabilities,1,1,1,1,0,1,0
+fixed_draft,resources,0,0,6,5,0,5,0
+fixed_draft,targeting,1,1,2,1,0,2,0
+fixed_draft,gaps,0,0,6,3,0,3,0
+fixed_draft,defensive_relevance,0,0,6,6,0,6,0
+fixed_draft,techniques,0,0,1,1,0,1,0
+evidence_first,attribution,0,0,5,4,0,4,0
+evidence_first,goals,0,0,1,1,0,1,0
+evidence_first,capabilities,1,1,2,2,0,2,0
+evidence_first,resources,0,0,0,0,0,0,0
+evidence_first,targeting,1,1,2,1,0,2,0
+evidence_first,gaps,0,0,4,3,0,4,0
+evidence_first,defensive_relevance,0,0,2,2,0,2,0
+evidence_first,techniques,0,0,1,1,0,1,0

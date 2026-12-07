@@ -1,0 +1,61 @@
+{
+  "schema_version": "threatproof-v4-canonical-input-1",
+  "original_zip_sha256": "0b0c435d756fa353290c51160dae3a57a0b69dcaf0f416a9d939eb00778ab200",
+  "legacy_data_files": 19,
+  "counts": {
+    "original_passages": 12,
+    "added_passages": 5,
+    "total_passages": 17,
+    "sources": 6,
+    "development_stress": 10,
+    "test_stress": 50,
+    "mapping_development": 4,
+    "mapping_test": 10,
+    "profile_tasks": 14
+  },
+  "attack": {
+    "version": "20.1",
+    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json",
+    "raw_bundle_included": false,
+    "group_id": "G1017"
+  },
+  "label_provenance": "Original and extension labels remain provisional; independent human review required.",
+  "migration_notes": [
+    "Original data files preserved byte-for-byte in legacy_data/.",
+    "New evidence is inherited from v4 and not independently verified; candidate quotations are marked unverified.",
+    "Source family for the added joint advisory passages is normalized to the original S02 family.",
+    "Prior v4 G01 development mapping case was replaced with a distinct generic null control to avoid a near-duplicate of G08 test. This changes the development mapping label only.",
+    "Original passage tasks remain in legacy_data; v4 strategic profile tasks are separate and are not directly comparable with earlier passage-level experiments."
+  ],
+  "files": {
+    "data/corpus.jsonl": "823ffa911e951568c1a782acd47b93b59e2c369366c84c9e05b07ba194c7dae6",
+    "data/mapping_inputs.jsonl": "f7883c81a98270d1e53a5376ae8ad013a88adc80069ee60155eea39b0236b5cb",
+    "data/mapping_labels_PROVISIONAL.jsonl": "732f055cd12377e2d2721dc35cd5eedd02a9a29edf5105611b10c127195911c9",
+    "data/mapping_reference_review.csv": "8d98fda69bf889f39c2d54c7ded1d4110eddc8582fb30550c835f00bcbdac2b4",
+    "data/mitre_evidence_extension.jsonl": "9da7d251ecdeec579b4205284c1466bf89ed994b260999321a0cd7b78f376ebb",
+    "data/profile_tasks.jsonl": "a94ee8c00d537228f42293a76fd7f948c8b05e83575dd6f7948ab34920be8505",
+    "data/reference_fact_review.csv": "a48548044b0c4bceea0c227cb79896ea9bb0ae3722059f3e61c8556128c923a4",
+    "data/reference_facts_PROVISIONAL.jsonl": "ad1ebe21279e1c839f5ca3dfe9b19522880559bf3189ea432d3f193789597c60",
+    "data/sources.jsonl": "6efd83db5ba64590cfc12c4b3433737639a36f07c2a06c2601f6300a5ac1b2c1",
+    "data/stress_reference_review.csv": "bbaf37588b617c925d24e528dde308106f44c693b4eb4dda14ad79125c8af14b",
+    "legacy_data/annotation_blind.csv": "343f126e03bbe1834f7c3d1f2b5bfe0872426c92cff7cba87ebfd76fcb00c360",
+    "legacy_data/annotations.jsonl": "b556135008279fcf5a80613fe5b7ac9936dcd495603e45775c5ce21c630024e6",
+    "legacy_data/attack_catalogue.jsonl": "203f295e0487fbbbca41fec3cb057b2c8dba05d42943944bde007658db0ea91f",
+    "legacy_data/corpus.jsonl": "33755efe46476c456ca762a8a43dddd58382cbce9102e9dc5a708a2fa0819208",
+    "legacy_data/development_inputs.jsonl": "ca716c57de448bb4e108f87dba9dc1d7bb964760b8a55cb5f7bbd2f5a4cc59ee",
+    "legacy_data/development_labels.jsonl": "b5efd7dcaa2d7f700e5ceb1434229afd70fc91a07a0b73a7068465c0b8b0b061",
+    "legacy_data/fictional_context_inputs.jsonl": "dfc95549eea5195ccd162d6cfda9e94b49b8e03be7389069b9081df3e98a5e60",
+    "legacy_data/fictional_context_labels.jsonl": "2688cfddfd55c59d4e67329b5b5ef656a81b411bea26203e4c33061d349ea963",
+    "legacy_data/mapping_inputs.jsonl": "fab642421412c5d6746ff112ee2369b573846fc610a428df701eb715a4bc5729",
+    "legacy_data/mapping_labels.jsonl": "e291e984792c65083303cdb16ea5081d632b8ecec88d58499155c63fee16eedc",
+    "legacy_data/passages.jsonl": "8a060c45e37a5ebabf5bcae0a13653585bd595ca72468a6dd675d63518d47189",
+    "legacy_data/reference_claims.jsonl": "84fa70cd8e212cb6972e9e2fdaba2dea22f45fb0ac417dd8347848c649594831",
+    "legacy_data/source_audit.jsonl": "3a4a9eaf1c403269b73707e18fc9e17e25ae38b5fb9fb4d4c9bd51a6f2c26812",
+    "legacy_data/sources.jsonl": "6efd83db5ba64590cfc12c4b3433737639a36f07c2a06c2601f6300a5ac1b2c1",
+    "legacy_data/stress_test_draft.jsonl": "1b187702c644615dfbac708da717228e3aec329ee9ce01b1b6ea8cbcedd0e6c2",
+    "legacy_data/tasks.jsonl": "feb1768c349a79072aa5593a492990ed0618e3f2eb674cba07328a0f4a485d2d",
+    "legacy_data/test_inputs.jsonl": "a70e9cbca92f2915fa8016660aa2b5f0ed7c95c6724de75f65295bc33025aabf",
+    "legacy_data/test_labels.jsonl": "ab2ba8f0c2179362e621b6d8974b0d7a003fcd636a1e96e108de46c7429bffd2",
+    "legacy_data/test_labels_draft.jsonl": "0215434b5679a1155f7edca90fc8838bd9d2ba2f471a23207119c5ffc6c31068"
+  }
+}

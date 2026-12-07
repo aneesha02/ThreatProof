@@ -1,0 +1,12 @@
+{
+  "split": "test",
+  "base": "/kaggle/working/threatproof_v5/results/v5plus_r1_test",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "seed": 42,
+  "independent_human_validation": false,
+  "coverage": "passage-level proxy; frozen and rejudged inventories separate; bounds conditional on eligible inventory and jointly valid claims",
+  "challenge": "eight fictional controls, not a real-world benchmark; oracle tests gate wiring; model tests detection",
+  "generation": "field-focused goals/resources only; other evidence-first outputs preserved; same final per-field cap; candidate budget differs",
+  "test_status": "post-test exploratory",
+  "original_outputs_preserved": true
+}

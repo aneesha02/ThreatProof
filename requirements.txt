@@ -1,0 +1,14 @@
+transformers>=4.51,<5
+huggingface-hub>=0.34,<1.0
+accelerate>=1.0
+bitsandbytes>=0.45
+torch
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+requests
+tqdm
+tabulate
+nbformat
